@@ -1,0 +1,13 @@
+.venv/
+.vscode/
+__pycache__/
+app/__pycache__/
+tests/__pycache__/
+tests/unit/__pycache__/
+tests/integration/__pycache__/
+*.pyc
+*.log
+tests/artifacts/
+app/cache.json
+data/user_responses.json
+data/genai_calls.jsonl

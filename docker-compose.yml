@@ -1,0 +1,56 @@
+version: "3.9"
+
+services:
+  # API FastAPI (recommandé pour production)
+  aisca-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+      - ENV=production
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./data:/app/data
+      - ./app:/app/app
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+    networks:
+      - aisca-network
+
+  # Streamlit (LOCAL - interface utilisateur)
+  aisca-streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8501:8501"
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+      - ENV=production
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./data:/app/data
+      - ./app:/app/app
+    command: streamlit run app/main.py --server.port 8501 --logger.level=warning
+    depends_on:
+      aisca-api:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - aisca-network
+
+networks:
+  aisca-network:
+    driver: bridge
+
+volumes:
+  aisca-data:
+    driver: local

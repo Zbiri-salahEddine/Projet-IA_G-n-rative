@@ -1,0 +1,65 @@
+{
+  "provider": "gemini",
+  "description": "Configuration des modèles Gemini via API Google",
+  "api_endpoint": "https://generativelanguage.googleapis.com/v1beta/models",
+  "require_api_key": true,
+  "api_key_env_var": "AIzaSyDuSwfmpXoOFH0g5ocj1Ca8ktnJODSrwG8",
+  
+  "available_models": [
+    {
+      "id": "gemini-1.5-flash",
+      "name": "Gemini 1.5 Flash",
+      "description": "Fast and cost-effective. Best for simple tasks.",
+      "input_tokens": 1000000,
+      "output_tokens": 4000,
+      "recommended_use_cases": [
+        "text_enrichment",
+        "simple_text_generation",
+        "fast_analysis"
+      ],
+      "estimated_latency_ms": 500,
+      "cost_per_million_input_tokens": 0.075,
+      "cost_per_million_output_tokens": 0.3
+    },
+    {
+      "id": "gemini-2.0-flash",
+      "name": "Gemini 2.0 Flash",
+      "description": "Enhanced version with better quality. Good for general use.",
+      "input_tokens": 1000000,
+      "output_tokens": 8000,
+      "recommended_use_cases": [
+        "content_generation",
+        "analysis",
+        "recommendations",
+        "text_enrichment"
+      ],
+      "estimated_latency_ms": 800,
+      "cost_per_million_input_tokens": 0.1,
+      "cost_per_million_output_tokens": 0.4
+    },
+    {
+      "id": "gemini-pro",
+      "name": "Gemini Pro (Legacy)",
+      "description": "Advanced reasoning. For complex tasks.",
+      "input_tokens": 30000,
+      "output_tokens": 4096,
+      "recommended_use_cases": [
+        "complex_analysis",
+        "advanced_reasoning",
+        "code_generation"
+      ],
+      "estimated_latency_ms": 2000,
+      "cost_per_million_input_tokens": 0.5,
+      "cost_per_million_output_tokens": 1.5
+    }
+  ],
+  
+  "default_model": "gemini-1.5-flash",
+  
+  "system_messages": {
+    "enrichment": "You are a text enrichment assistant. Enhance the provided text with more details, clarity, and context while maintaining the original meaning.",
+    "analysis": "You are an expert analyst. Provide deep analysis and insights about the provided content.",
+    "generation": "You are a creative content generator. Generate high-quality, relevant content based on the user's request.",
+    "recommendation": "You are a recommendation expert. Provide thoughtful, personalized recommendations based on the user's profile and needs."
+  }
+}

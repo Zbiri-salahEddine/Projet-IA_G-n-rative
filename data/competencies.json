@@ -1,0 +1,115 @@
+{
+  "blocks": [
+    {
+      "id": "B1",
+      "name": "Data Analysis",
+      "description": "Exploration, nettoyage et visualisation de données pour générer des insights fiables.",
+      "weight": 1.0,
+      "competencies": [
+        {
+          "id": "C01",
+          "name": "Data cleaning",
+          "description": "Capacité à préparer et fiabiliser des jeux de données hétérogènes.",
+          "keywords": ["wrangling", "quality checks", "feature cleaning"]
+        },
+        {
+          "id": "C02",
+          "name": "Data visualization",
+          "description": "Conception de dashboards et storytelling data.",
+          "keywords": ["dashboard", "Power BI", "communication"]
+        },
+        {
+          "id": "C03",
+          "name": "Statistical analysis",
+          "description": "Maîtrise des statistiques descriptives et inférentielles.",
+          "keywords": ["hypothesis testing", "confidence interval", "AB testing"]
+        },
+        {
+          "id": "C04",
+          "name": "Python programming",
+          "description": "Scripts analytiques, notebooks et packaging léger.",
+          "keywords": ["pandas", "numpy", "notebook"]
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "Machine Learning",
+      "description": "Conception, entraînement et évaluation de modèles supervisés/non-supervisés.",
+      "weight": 1.2,
+      "competencies": [
+        {
+          "id": "C05",
+          "name": "Modeling",
+          "description": "Choix d'algorithmes, tuning et validation croisée.",
+          "keywords": ["classification", "regression", "ensembles"]
+        },
+        {
+          "id": "C06",
+          "name": "Feature engineering",
+          "description": "Création et sélection de variables robustes.",
+          "keywords": ["scaling", "encoding", "pipelines"]
+        },
+        {
+          "id": "C07",
+          "name": "Model evaluation",
+          "description": "Suivi des métriques, détection de drift.",
+          "keywords": ["precision", "recall", "roc", "monitoring"]
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "Natural Language Processing",
+      "description": "Extraction d'information et modélisation de textes.",
+      "weight": 1.1,
+      "competencies": [
+        {
+          "id": "C08",
+          "name": "Text preprocessing",
+          "description": "Tokenisation, normalisation, gestion du multilingue.",
+          "keywords": ["tokenization", "stemming", "spaCy"]
+        },
+        {
+          "id": "C09",
+          "name": "Embeddings",
+          "description": "Utilisation d'embeddings statiques et contextuels.",
+          "keywords": ["SBERT", "transformers", "semantic search"]
+        },
+        {
+          "id": "C10",
+          "name": "NLP deployment",
+          "description": "Intégration de modèles NLP dans des produits.",
+          "keywords": ["API", "monitoring", "latency"]
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "Data & MLOps",
+      "description": "Industrialisation, qualité et observabilité des pipelines IA.",
+      "weight": 0.9,
+      "competencies": [
+        {
+          "id": "C11",
+          "name": "Data engineering foundations",
+          "description": "Orchestration, ETL/ELT et gestion des sources.",
+          "keywords": ["Spark", "Airflow", "dbt"]
+        },
+        {
+          "id": "C12",
+          "name": "MLOps practices",
+          "description": "CI/CD, suivi des modèles et packaging.",
+          "keywords": ["Docker", "mlflow", "testing"]
+        },
+        {
+          "id": "C13",
+          "name": "Governance & ethics",
+          "description": "Sécurité, conformité et réduction des biais.",
+          "keywords": ["ethics", "bias", "governance"]
+        }
+      ]
+    }
+  ]
+}
+

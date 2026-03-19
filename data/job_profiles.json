@@ -1,0 +1,35 @@
+{
+  "jobs": [
+    {
+      "id": "J01",
+      "title": "Data Analyst",
+      "summary": "Pilote la collecte, l'analyse et la restitution d'insights business avec des outils BI.",
+      "required_competencies": ["C01", "C02", "C03", "C04"]
+    },
+    {
+      "id": "J02",
+      "title": "Machine Learning Engineer",
+      "summary": "Construit et industrialise des modèles ML robustes au service des produits data.",
+      "required_competencies": ["C04", "C05", "C06", "C07", "C12"]
+    },
+    {
+      "id": "J03",
+      "title": "Data Scientist",
+      "summary": "End-to-end : cadrage, modélisation avancée, storytelling et livraison.",
+      "required_competencies": ["C01", "C03", "C04", "C05", "C06", "C07", "C09"]
+    },
+    {
+      "id": "J04",
+      "title": "NLP Engineer",
+      "summary": "Spécialiste des pipelines et systèmes conversationnels basés sur les LLM/NLP.",
+      "required_competencies": ["C04", "C08", "C09", "C10", "C12"]
+    },
+    {
+      "id": "J05",
+      "title": "AI Product Lead",
+      "summary": "Coordonne les initiatives IA, garantit valeur business et conformité.",
+      "required_competencies": ["C02", "C07", "C11", "C12", "C13"]
+    }
+  ]
+}
+

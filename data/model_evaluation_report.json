@@ -1,0 +1,25 @@
+{
+  "base_model": {
+    "model_path": "C:\\Users\\sltec\\Desktop\\AISCA\\models\\api_downloaded\\all-MiniLM-L6-v2",
+    "positive_mean": 0.4822,
+    "negative_mean": 0.1213,
+    "separation_margin": 0.3609,
+    "positive_scores": [
+      0.5217,
+      0.6225,
+      0.4362,
+      0.3998,
+      0.4308
+    ],
+    "negative_scores": [
+      -0.0104,
+      0.3074,
+      0.1055,
+      0.2118,
+      -0.0077
+    ]
+  },
+  "comparison_available": false,
+  "winner": "base_model",
+  "notes": "No user-trained model is shipped in this repository version. Evaluation is limited to the local base SBERT model."
+}

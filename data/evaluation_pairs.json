@@ -1,0 +1,46 @@
+{
+  "positive_pairs": [
+    [
+      "I clean messy datasets with Python and quality checks.",
+      "Data cleaning. Capacite a preparer et fiabiliser des jeux de donnees heterogenes."
+    ],
+    [
+      "I build dashboards and data stories for business teams.",
+      "Data visualization. Conception de dashboards et storytelling data."
+    ],
+    [
+      "I tune classification and regression models with cross validation.",
+      "Modeling. Choix d'algorithmes, tuning et validation croisee."
+    ],
+    [
+      "I use sentence embeddings and transformers for semantic search.",
+      "Embeddings. Utilisation d'embeddings statiques et contextuels."
+    ],
+    [
+      "I package machine learning services with Docker and CI CD.",
+      "MLOps practices. CI/CD, suivi des modeles et packaging."
+    ]
+  ],
+  "negative_pairs": [
+    [
+      "I clean messy datasets with Python and quality checks.",
+      "Governance & ethics. Securite, conformite et reduction des biais."
+    ],
+    [
+      "I build dashboards and data stories for business teams.",
+      "NLP deployment. Integration de modeles NLP dans des produits."
+    ],
+    [
+      "I tune classification and regression models with cross validation.",
+      "Data visualization. Conception de dashboards et storytelling data."
+    ],
+    [
+      "I use sentence embeddings and transformers for semantic search.",
+      "Data engineering foundations. Orchestration, ETL/ELT et gestion des sources."
+    ],
+    [
+      "I package machine learning services with Docker and CI CD.",
+      "Statistical analysis. Maitrise des statistiques descriptives et inferentielles."
+    ]
+  ]
+}
